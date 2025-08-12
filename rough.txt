@@ -1,0 +1,32 @@
+website that fetches and display industry data from the given api,
+a clean and responsive ui ,
+
+use react js
+use any material ui
+
+Display these fields in MUI Cards arranged in a responsive grid:
+i. Industry (name)
+ii. Description
+iii. Common Observable Behaviors
+iv. Example Companies
+v. Example Roles
+vi. Image (from ImageUrl field)
+Display industries using Cards in a responsive grid or use Table layout
+ Filtering
+a. Implement filters for:
+i. Industry (name)
+ii. Description
+iii. Any other relevant fields (optional)
+b. Add filters from frontend code.
+b. Sorting
+a. Allow sorting industries by:
+i. Title (A-Z / Z-A)
+ii. Additional sorting options are welcome
+
+4. Search
+a. Add a search bar for users to search by:
+i. Industry
+ii. Role name
+iii. Competency Name
+iv. Sub competency Name
+b. If search takes time, implement debouncing (e.g., 300ms delay) to reduce API requests
